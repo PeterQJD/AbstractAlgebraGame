@@ -1,4 +1,4 @@
-import GameServer.Commands
+import GameApi
 
 /--
 The natural numbers. These are used in Tutorial World to demonstrate certain tactics.

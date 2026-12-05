@@ -1,4 +1,4 @@
-import GameServer.Commands
+import GameApi
 import Game.Levels.TutorialWorld
 import Game.Levels.SemigroupWorld
 import Game.Levels.MonoidWorld
