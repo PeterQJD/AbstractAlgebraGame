@@ -13,7 +13,7 @@ open MySemigroup
 open MyMonoid
 open MyGroup
 
-variable {G : Type} [int : MyGroup G]
+variable {G : Type} [inst : MyGroup G]
 
 namespace MyGroup
 

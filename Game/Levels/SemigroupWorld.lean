@@ -1,4 +1,4 @@
-import Game.Levels.SemigroupWorld.L01_associatvity
+import Game.Levels.SemigroupWorld.L01_associativity
 import Game.Levels.SemigroupWorld.L02_using_assoc
 import Game.Levels.SemigroupWorld.L03_idempotent
 import Game.Levels.SemigroupWorld.L04_prod_idempotent

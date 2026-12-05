@@ -1,4 +1,4 @@
-import Game.Levels.SemigroupWorld.L01_associatvity
+import Game.Levels.SemigroupWorld.L01_associativity
 
 World "SemigroupWorld"
 
