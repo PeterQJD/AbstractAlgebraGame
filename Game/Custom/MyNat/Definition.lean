@@ -1,5 +1,3 @@
-import Game.Custom.Tactics.LabelAttr
-
 /--The natural numbers. These are used in Tutorial World to demonstrate certain tactics.-/
 inductive MyNat where
 | zero : MyNat
@@ -16,13 +14,11 @@ namespace MyNat
 instance : Inhabited MyNat where
   default := MyNat.zero
 
-@[MyNat_decide]
 def ofNat (x : Nat) : MyNat :=
   match x with
   | Nat.zero    => MyNat.zero
   | Nat.succ b  => MyNat.succ (ofNat b)
 
-@[MyNat_decide]
 def toNat (x : MyNat) : Nat :=
   match x with
   | MyNat.zero    => Nat.zero
@@ -34,7 +30,6 @@ instance instOfNat {n : Nat} : OfNat MyNat n where
 instance : ToString MyNat where
   toString p := toString (toNat p)
 
-@[MyNat_decide]
 theorem zero_eq_0 : MyNat.zero = 0 := rfl
 
 def one : MyNat := MyNat.succ 0
