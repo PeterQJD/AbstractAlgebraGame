@@ -22,9 +22,23 @@ Lean is a programming language and in order to play the game, we will need to le
 "
 
 Info "
-*Game version: 0.1*
+*Game version 0.2 (December 2026)*
 
-*Recent additions: new levels to Tutorial World*
+## About this game
+
+The game has five worlds:
+
+* **Tutorial World** introduces the Lean tactics used throughout the game.
+* **Semigroup World**, **Monoid World**, **Inverse Semigroup World** and **Group World**
+  build up the basic theory of each structure from its axioms.
+
+After Tutorial World, the worlds unlock as you complete the ones they build on.
+
+## What's new in version 0.2
+
+* Updated to work with the current game server.
+* Fixed several levels whose descriptions didn't match the statement to be proved.
+* The induction level in Tutorial World now shows `0` instead of `MyNat.zero`.
 
 ## Progress saving
 
@@ -36,12 +50,12 @@ Warning: In most browsers, deleting cookies will also clear the local storage
 
 ## Credits
 
-* **Creators:** Peter Davidson, Alexander Brown, Adam Kennedy
+* **Creators:** Peter Davidson, Alexander Brown, Adam Kennedy (University of Strathclyde)
 * **Game Engine:** Alexander Bentkamp, Jon Eugster, Patrick Massot
 
 ## Problems?
 
-If you experience issues / bugs, please open github issues:
+If you experience issues or bugs, please open a GitHub issue:
 
 * For issues with the game engine, please open an
 [issue at the lean4game](https://github.com/leanprover-community/lean4game/issues) repo.
