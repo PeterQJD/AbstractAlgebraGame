@@ -7,7 +7,7 @@ Level 11
 Title "Commutativity"
 
 Introduction "
-In this, the final level of Group World, you will prove that if, for all $x ∈ G$, $x * x = e$ then $G$ is a commutative group.
+In this level you will prove that if, for all $x ∈ G$, $x * x = e$ then $G$ is a commutative group.
 "
 
 open MySemigroup
@@ -23,7 +23,7 @@ namespace MyGroup
 /--
 Let $G$ be a group. If, for all $x ∈ G$, $x * x = e$ then $G$ is a commutative group.
 -/
-Statement mul_comm_of_sq_eq_one {a b : G} (h : ∀ x : G, x * x = e) : a * b = b * a := by
+Statement mul_comm_of_sq_eq_id {a b : G} (h : ∀ x : G, x * x = e) : a * b = b * a := by
   nth_rewrite 1 [← mul_id b]
   nth_rewrite 1 [← mul_id a]
   nth_rewrite 1 [← mul_inv a]
@@ -39,9 +39,9 @@ Statement mul_comm_of_sq_eq_one {a b : G} (h : ∀ x : G, x * x = e) : a * b = b
   rfl
 
 Conclusion "
-Well done!
+Well done! Such a group $G$ is therefore a **commutative group**.
 "
 
 end MyGroup
 
-NewTheorem MyGroup.mul_comm_of_sq_eq_one
+NewTheorem MyGroup.mul_comm_of_sq_eq_id

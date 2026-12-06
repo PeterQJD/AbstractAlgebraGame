@@ -27,6 +27,4 @@ Conclusion "
 Very good! You've completed Monoid World.
 
 The focus of the next world is on groups. We obtain a group from a monoid by adding inverse elements.
-
-Alternatively, we can form a group by adding an identity element to a Inverse Semigroup, so you may wish to complete that world before moving on to Group World.
 "

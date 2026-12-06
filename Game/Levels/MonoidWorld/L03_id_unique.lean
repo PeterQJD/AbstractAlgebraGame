@@ -26,6 +26,8 @@ Statement id_unique (f : M) (h1 : ∀ a, f * a = a) (h2 : ∀ a, a * f = a) : f 
 
 Conclusion "
 Good work!
+
+Notice that you didn't need `h2`: an element $f$ with $f * a = a$ for all $a$ is already equal to $e$. Can you prove the same using only `h2`?
 "
 
 end MyMonoid

@@ -34,14 +34,31 @@ TheoremDoc MySemigroup.sq_assoc as "sq_assoc" in "Semigroup Theorems"
 -- INVERSE SEMIGROUP THEOREMS
 
 /--
-For all $a$ in an inverse semigroup $S$ there exists a unique element $a⁻¹$ satisfying $a * a⁻¹ * a = a$.
+For all $a$ in an inverse semigroup $S$, $a * a⁻¹ * a = a$.
 -/
 TheoremDoc MyInvSemigroup.mul_inv_mul as "mul_inv_mul" in "Inverse Semigroup Axioms"
 
 /--
-For all $a$ in an inverse semigroup $S$ there exists a unique element $a⁻¹$ satisfying $a⁻¹ * a * a⁻¹ = a⁻¹$.
+For all $a$ in an inverse semigroup $S$, $a⁻¹ * a * a⁻¹ = a⁻¹$.
 -/
 TheoremDoc MyInvSemigroup.inv_mul_inv as "inv_mul_inv" in "Inverse Semigroup Axioms"
+
+/--
+Inverses in an inverse semigroup $S$ are unique: if $a, b ∈ S$ satisfy $a * b * a = a$ and $b * a * b = b$, then $b = a⁻¹$.
+
+`apply inv_unique` proves a goal of the form `b = a⁻¹` and leaves the two equations as new goals.
+-/
+TheoremDoc MyInvSemigroup.inv_unique as "inv_unique" in "Inverse Semigroup Axioms"
+
+/--
+For all $a$ in an inverse semigroup $S$, $(a⁻¹)⁻¹ = a$.
+-/
+TheoremDoc MyInvSemigroup.inv_inv as "inv_inv" in "Inverse Semigroup Theorems"
+
+/--
+Let $S$ be an inverse semigroup and let $e ∈ S$ be an idempotent. Then $e⁻¹ = e$.
+-/
+TheoremDoc MyInvSemigroup.inv_of_idempotent as "inv_of_idempotent" in "Inverse Semigroup Theorems"
 
 /--
 Let $S$ be an inverse semigroup and let $a, b ∈ S$. Let $x = (a * b)⁻¹$. Then $b * x * a$ is an idempotent.
@@ -49,9 +66,24 @@ Let $S$ be an inverse semigroup and let $a, b ∈ S$. Let $x = (a * b)⁻¹$. Th
 TheoremDoc MyInvSemigroup.inv_prod_idempotent as "inv_prod_idempotent" in "Inverse Semigroup Theorems"
 
 /--
-Let $S$ be an inverse semigroup and let $a, b ∈ S$ be idempotents. Let $x = (a * b)⁻¹$. Then $b * x * a$ is the inverse of $a * b$.
+Let $S$ be an inverse semigroup and let $a, b ∈ S$ be idempotents. Let $x = (a * b)⁻¹$. Then $b * x * a = (a * b)⁻¹$.
 -/
 TheoremDoc MyInvSemigroup.idempotent_inv as "idempotent_inv" in "Inverse Semigroup Theorems"
+
+/--
+Let $S$ be an inverse semigroup and let $a, b ∈ S$ be idempotents. Then $a * b$ is an idempotent.
+-/
+TheoremDoc MyInvSemigroup.idempotent_mul as "idempotent_mul" in "Inverse Semigroup Theorems"
+
+/--
+In an inverse semigroup, idempotents commute: if $a, b ∈ S$ are idempotents, then $a * b = b * a$.
+-/
+TheoremDoc MyInvSemigroup.idempotent_comm as "idempotent_comm" in "Inverse Semigroup Theorems"
+
+/--
+Let $S$ be an inverse semigroup and let $a, b ∈ S$. Then $(a * b)⁻¹ = b⁻¹ * a⁻¹$.
+-/
+TheoremDoc MyInvSemigroup.product_inv as "product_inv" in "Inverse Semigroup Theorems"
 
 -- MONOID THEOREMS
 
@@ -137,4 +169,4 @@ TheoremDoc MyGroup.mul_eq_of_eq_mul_inv as "mul_eq_of_eq_mul_inv" in "Group Theo
 /--
 Let $G$ be a group. If, for all $x ∈ G$, $x * x = e$ then $G$ is a commutative group.
 -/
-TheoremDoc MyGroup.mul_comm_of_sq_eq_one as "mul_comm_of_sq_eq_one" in "Group Theorems"
+TheoremDoc MyGroup.mul_comm_of_sq_eq_id as "mul_comm_of_sq_eq_id" in "Group Theorems"

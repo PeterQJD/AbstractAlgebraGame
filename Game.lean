@@ -22,7 +22,7 @@ Lean is a programming language and in order to play the game, we will need to le
 "
 
 Info "
-*Game version 0.2 (December 2026)*
+*Game version 0.3 (December 2026)*
 
 ## About this game
 
@@ -34,11 +34,13 @@ The game has five worlds:
 
 After Tutorial World, the worlds unlock as you complete the ones they build on.
 
-## What's new in version 0.2
+## What's new in version 0.3
 
-* Updated to work with the current game server.
-* Fixed several levels whose descriptions didn't match the statement to be proved.
-* The induction level in Tutorial World now shows `0` instead of `MyNat.zero`.
+* Inverse Semigroup World now includes the axiom that inverses are unique, and five new levels
+  building up to the theorem that idempotents commute. Its levels have been reordered, so the
+  levels marked as completed in that world may not match the ones you played.
+* A new final level in Group World: every group is an inverse semigroup.
+* Group World now opens as soon as you complete Monoid World.
 
 ## Progress saving
 
@@ -73,7 +75,6 @@ CaptionLong "In this game you will prove basic propositions in different algebra
 -- Manually adding dependencies as a consequence of more modular handling of structures.
 Dependency SemigroupWorld → MonoidWorld
 Dependency SemigroupWorld → InverseSemigroupWorld
-Dependency InverseSemigroupWorld → GroupWorld
 Dependency MonoidWorld → GroupWorld
 
 /-! Build the game. Show's warnings if it found a problem with your game. -/
