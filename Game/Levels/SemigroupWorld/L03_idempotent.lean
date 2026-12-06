@@ -22,5 +22,5 @@ Statement (a : S) : Idempotent a ↔ a * a = a := by
   rfl
 
 Conclusion "
-You can now use `rewrite [Idempotent]` to transform `Idempotent (a)` to `a * a = a` whenever you see it in a goal.`
+You can now use `rewrite [Idempotent]` to transform `Idempotent (a)` to `a * a = a` whenever you see it in a goal.
 "

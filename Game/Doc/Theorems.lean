@@ -14,11 +14,6 @@ Here, $\text{succ}$ denotes the successor function. For example, if $b = 3$, the
 -/
 TheoremDoc MyNat.add_succ as "add_succ" in "Tutorial"
 
-/--
-This matches the MyNat zero with the literal 0.
--/
-TheoremDoc MyNat.zero_eq_0 as "zero_eq_0" in "Tutorial"
-
 -- SEMIGROUP THEOREMS
 
 /--
@@ -81,7 +76,7 @@ In a commutative monoid $M$, multiplication is **commutative**: $∀ a, b ∈ M$
 TheoremDoc MyCommMonoid.mul_comm as "mul_comm" in "Monoid Axioms"
 
 /--
-The identitiy element of a monoid is unqiue.
+The identity element of a monoid is unique.
 -/
 TheoremDoc MyMonoid.id_unique as "id_unique" in "Monoid Theorems"
 
@@ -105,7 +100,7 @@ For all elements $a$ in a group $G$, $(a⁻¹)⁻¹ = a$.
 TheoremDoc MyGroup.inv_inv as "inv_inv" in "Group Theorems"
 
 /--
-Le $G$ be a group and let $a, b ∈ G$. If $a * b = b$ then $a = e$.
+Let $G$ be a group and let $a, b ∈ G$. If $a * b = b$ then $a = e$.
 -/
 TheoremDoc MyGroup.mul_left_eq_self as "mul_left_eq_self" in "Group Theorems"
 
@@ -125,22 +120,21 @@ Let $G$ be a group and let $a, b ∈ G$. If $a * b = e$ then $b = a⁻¹$.
 TheoremDoc MyGroup.inv_eq_of_mul_eq_id as "inv_eq_of_mul_eq_id" in "Group Theorems"
 
 /--
-Let $G$ be a group and let $a, b ∈ G$. Then $(a * b)⁻¹ = b⁻¹ * a⁻¹$$.
+Let $G$ be a group and let $a, b ∈ G$. Then $(a * b)⁻¹ = b⁻¹ * a⁻¹$.
 -/
 TheoremDoc MyGroup.product_inv as "product_inv" in "Group Theorems"
 
 /--
-This theorem states that for elements $a, x, y ∈ G $.
-If $a * x = a * y$ is true, then $x = y$.
+Let $G$ be a group and let $a, b, c ∈ G$. If $a * b = a * c$ then $b = c$.
 -/
 TheoremDoc MyGroup.mul_left_cancel as "mul_left_cancel" in "Group Theorems"
 
 /--
-Let $G$ be a group and let $a, b, x ∈ G$. If $x = b * a⁻¹$ then $a * x = b$.
+Let $G$ be a group and let $a, b, x ∈ G$. If $x = b * a⁻¹$ then $x * a = b$.
 -/
-TheoremDoc MyGroup.mul_eq_of_eq_inv_mul as "mul_eq_of_eq_inv_mul" in "Group Theorems"
+TheoremDoc MyGroup.mul_eq_of_eq_mul_inv as "mul_eq_of_eq_mul_inv" in "Group Theorems"
 
 /--
-Let $G$ be a group. If, for all $x ∈ G$, $x ^ 2 = e$ then $G$ is a commutative group.
+Let $G$ be a group. If, for all $x ∈ G$, $x * x = e$ then $G$ is a commutative group.
 -/
 TheoremDoc MyGroup.mul_comm_of_sq_eq_one as "mul_comm_of_sq_eq_one" in "Group Theorems"

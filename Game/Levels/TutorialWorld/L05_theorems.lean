@@ -6,7 +6,7 @@ Level 5
 Title "Using theorems"
 
 Introduction "
-To help us prove our theorems, we have access to Mathlib, which is a large library of definitions and proofs.
+To help us prove our theorems, we can use theorems that have already been proved.
 
 For example, `add_zero` is a proof of `∀ a ∈ ℕ, a + 0 = a`.
 
@@ -29,7 +29,7 @@ Statement (m : MyNat) : m + 0 = m := by
 Conclusion "
 Good work!
 
-The `rfl`, `rewrite` and `exact` tactics will be the main workhorses for all future worlds, but occassionally we will require some different tactics.
+The `rfl`, `rewrite` and `exact` tactics will be the main workhorses for all future worlds, but occasionally we will require some different tactics.
 
-These will be introduced over the next few levels of Tutorial World, starting with `sym`.
+These will be introduced over the next few levels of Tutorial World, starting with `symm`.
 "

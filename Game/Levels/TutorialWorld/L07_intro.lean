@@ -3,7 +3,7 @@ import Game.Levels.TutorialWorld.L06_symmetry
 World "TutorialWorld"
 Level 7
 
-Title "The intro tactic."
+Title "The intro tactic"
 
 Introduction "
 In level 5 we proved that for a given `m ∈ ℕ`, `m + 0 = m`. In this level we will prove the more general statement `∀ m ∈ ℕ, m + 0 = m`.

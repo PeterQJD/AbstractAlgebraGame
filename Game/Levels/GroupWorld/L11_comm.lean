@@ -7,7 +7,7 @@ Level 11
 Title "Commutativity"
 
 Introduction "
-In this, the final level of Group World, you will prove that if, for all $x ∈ G$, $x ^ 2 = e$ then $G$ is a commutative group.
+In this, the final level of Group World, you will prove that if, for all $x ∈ G$, $x * x = e$ then $G$ is a commutative group.
 "
 
 open MySemigroup
@@ -21,7 +21,7 @@ variable {G : Type} [inst : MyGroup G]
 namespace MyGroup
 
 /--
-Let $G$ be a group. If, for all $x ∈ G$, $x ^ 2 = e$ then $G$ is a commutative group.
+Let $G$ be a group. If, for all $x ∈ G$, $x * x = e$ then $G$ is a commutative group.
 -/
 Statement mul_comm_of_sq_eq_one {a b : G} (h : ∀ x : G, x * x = e) : a * b = b * a := by
   nth_rewrite 1 [← mul_id b]

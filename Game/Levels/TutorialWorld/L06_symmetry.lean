@@ -3,7 +3,7 @@ import Game.Levels.TutorialWorld.L05_theorems
 World "TutorialWorld"
 Level 6
 
-Title "The symmetry tactic."
+Title "The symm tactic"
 
 Introduction "
 The `symm` tactic will rewrite the current goal from `m = n` to `n = m`.
@@ -14,20 +14,15 @@ Try either approach to close the current goal."
 
 NewTactic symm
 
--- I don't know how to stop both hints from appearing at the same time. I want only one to appear depending on which route the user has taken: symm or symm at h.
-
 /--If $n$ and $m$ are natural numbers, and $n = m$, then $m = n$.-/
 Statement (n m : ℕ) (h : n = m): m = n := by
   Branch
     symm
-    Hint (hidden := false) "The `exact` tactic will help."
     exact h
-
+  -- After `symm` and after `symm at h` the proof states only differ by swapping `n` and `m`,
+  -- so a hint can't tell the two routes apart: this one is written to fit both.
   symm at h
-  Branch
-    Hint (hidden := false) "You can now use the `exact` tactic."
-    exact h
-
+  Hint (hidden := false) "The goal now matches the hypothesis `h` exactly, so the `exact` tactic will help."
   exact h
 
 Conclusion "

@@ -4,9 +4,7 @@ World "GroupWorld"
 
 Level 3
 
-Title "
-The inverse of an inverse.
-"
+Title "The Inverse of an Inverse"
 
 Introduction "
 The goal of this level is to prove that for all $a ∈ G$ in a group $G$, $(a⁻¹)⁻¹ = a$.
@@ -25,7 +23,7 @@ namespace MyGroup
 variable {G : Type} [inst : MyGroup G]
 
 /--
-Let $G$ be a group and let $a$. Then $(a⁻¹)⁻¹ = a.
+Let $G$ be a group and let $a ∈ G$. Then $(a⁻¹)⁻¹ = a$.
 -/
 Statement inv_inv (a : G) : a ⁻¹ ⁻¹ = a := by
   rewrite [← id_mul a⁻¹⁻¹]

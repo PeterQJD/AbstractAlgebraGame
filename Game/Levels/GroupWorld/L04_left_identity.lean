@@ -4,14 +4,12 @@ World "GroupWorld"
 
 Level 4
 
-Title "
-Left identity.
-"
+Title "Left Identity"
 
 Introduction "
 In this level you will prove that if $a * b = b$ then $a = e$.
 
-In other words, if an element acts as a left identity, then it is the unqiue identity element.
+In other words, if an element acts as a left identity, then it is the unique identity element.
 "
 
 open MySemigroup

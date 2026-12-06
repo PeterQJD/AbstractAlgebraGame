@@ -13,5 +13,5 @@ An inverse semigroup is a semigroup $S$ in which every element has a unique inve
 
 The first level of this world will introduce the two key axioms: `mul_inv_mul` and `inv_mul_inv`. After that, we'll start proving some basic facts about inverse semigroups.
 
-Don't forget `mul_assoc`! Inverse semigroups are semigroups afterall and so associativity still holds.
+Don't forget `mul_assoc`! Inverse semigroups are semigroups after all, and so associativity still holds.
 "

@@ -7,7 +7,7 @@ Level 3
 Title "The Identity Element is Unique"
 
 Introduction "
-Now you are going to prove that the identity element $e$ is unique. In other words, if there exists an element $f ∈ M$ satisfying, for all $a ∈ M$, $f * a = a$ and $a * f = e$, then $f = e$.
+Now you are going to prove that the identity element $e$ is unique. In other words, if there exists an element $f ∈ M$ satisfying, for all $a ∈ M$, $f * a = a$ and $a * f = a$, then $f = e$.
 "
 
 open MyMonoid

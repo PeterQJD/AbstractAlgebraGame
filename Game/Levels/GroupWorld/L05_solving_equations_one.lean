@@ -4,9 +4,7 @@ World "GroupWorld"
 
 Level 5
 
-Title "
-Solving Equations 1
-"
+Title "Solving Equations 1"
 
 Introduction "
 A group provides enough structure for us to solve simple equations of the form $x * a = b$.
@@ -23,7 +21,7 @@ variable {G : Type} [inst : MyGroup G]
 namespace MyGroup
 
 /--
-Let $G$ be a group and let $a, b, x ∈ G$. If $x * a = b$ then $x = b⁻¹ * a$.
+Let $G$ be a group and let $a, b, x ∈ G$. If $x * a = b$ then $x = b * a⁻¹$.
 -/
 Statement eq_mul_inv_of_mul_eq {a b x : G} (h : x * a = b) : x = b * a⁻¹ := by
   rewrite [← h]
@@ -35,5 +33,7 @@ Statement eq_mul_inv_of_mul_eq {a b x : G} (h : x * a = b) : x = b * a⁻¹ := b
 Conclusion "
 Well done!
 "
+
+end MyGroup
 
 NewTheorem MyGroup.eq_mul_inv_of_mul_eq
