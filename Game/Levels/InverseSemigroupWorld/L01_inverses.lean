@@ -14,21 +14,23 @@ Title "Inverses"
 Introduction "
 In an inverse semigroup $S$ every element has a unique inverse. This means that for all $a ∈ S$ there exists $a⁻¹ ∈ S$ such that $a * a⁻¹ * a = a$ and $a⁻¹ * a * a⁻¹ = a⁻¹$.
 
-The first of these identities is called `mul_inv_mul` and the second is called `inv_mul_inv`. Together with `mul_assoc` they form the axioms of an inverse semigroup.
+The first of these identities is called `mul_inv_mul` and the second is called `inv_mul_inv`.
 
-Try them out!
+The third axiom, `inv_unique`, says that $a⁻¹$ is the *only* element with this property: if $b ∈ S$ satisfies $a * b * a = a$ and $b * a * b = b$, then $b = a⁻¹$. Together with `mul_assoc`, these are the axioms of an inverse semigroup.
+
+Try out the first two axioms! You'll need `inv_unique` in the next level.
 "
 
 open MyInvSemigroup
 
-NewDefinition MyInverseSemigroup
+NewDefinition MyInvSemigroup
 
-NewTheorem MyInvSemigroup.mul_inv_mul MyInvSemigroup.inv_mul_inv
+NewTheorem MyInvSemigroup.mul_inv_mul MyInvSemigroup.inv_mul_inv MyInvSemigroup.inv_unique
 
 variable {S : Type} [inst : MyInvSemigroup S]
 
 /--
-Let $S$ be an inverse semigroup. Then for all $a ∈ S$ there exists a unique inverse $a⁻¹ ∈ S$ such that $a * a⁻¹ * a = a$ and $a⁻¹ * a * a⁻¹ = a⁻¹$.
+Let $S$ be an inverse semigroup. Then for all $a ∈ S$, $a * a⁻¹ * a = a$ and $a⁻¹ * a * a⁻¹ = a⁻¹$.
 -/
 Statement (a : S) : a * a⁻¹ * a = a ∧ a⁻¹ * a * a⁻¹ = a⁻¹ := by
   constructor
@@ -39,4 +41,6 @@ Statement (a : S) : a * a⁻¹ * a = a ∧ a⁻¹ * a * a⁻¹ = a⁻¹ := by
 
 Conclusion "
 Good job!
+
+Without `inv_unique`, the first two axioms describe a *regular* semigroup in which each element comes with a chosen inverse. Regular semigroups can have elements with many inverses, and then several of the results in this world are false.
 "

@@ -1,9 +1,9 @@
-import Game.Levels.InverseSemigroupWorld.L01_inverses
+import Game.Levels.InverseSemigroupWorld.L02_inv_inv
 
 
 World "InverseSemigroupWorld"
 
-Level 2
+Level 3
 
 Title "Idempotents"
 

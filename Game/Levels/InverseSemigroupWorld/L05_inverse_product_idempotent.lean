@@ -1,9 +1,9 @@
 import Game.Levels.SemigroupWorld
-import Game.Levels.InverseSemigroupWorld.L02_idempotents
+import Game.Levels.InverseSemigroupWorld.L04_idempotent_self_inverse
 
 World "InverseSemigroupWorld"
 
-Level 3
+Level 5
 
 Title "Inverse Product Idempotent"
 

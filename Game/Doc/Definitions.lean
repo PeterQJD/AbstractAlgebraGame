@@ -25,14 +25,11 @@ DefinitionDoc MyCommSemigroup as "Commutative Semigroup" in "Semigroups"
 -- INVERSE SEMIGROUP DEFINITIONS
 
 /--
-An **inverse semigroup** is a semigroup $S$ that has the property that for all $a ∈ S$, there exists a unique element $a⁻¹ ∈ S$ such that  $a * a⁻¹ * a = a$ and $a⁻¹ * a * a⁻¹ = a⁻¹$.
--/
-DefinitionDoc MyInverseSemigroup as "Inverse Semigroup" in "Inverse Semigroups"
+An **inverse semigroup** is a semigroup $S$ in which every element has a unique inverse: for all $a ∈ S$ there is exactly one $a⁻¹ ∈ S$ such that $a * a⁻¹ * a = a$ and $a⁻¹ * a * a⁻¹ = a⁻¹$.
 
-/--
-A **weak inverse** of an element $x$ in a semigroup $S$ is some $y ∈ S$ such that $x * y * x = x ∧ y * x * y = y$.
+In this game, the axioms are `mul_inv_mul`, `inv_mul_inv` and the uniqueness axiom `inv_unique`.
 -/
-DefinitionDoc MyInverseSemigroup.Weak_inverse as "Weak inverse" in "Inverse Semigroups"
+DefinitionDoc MyInvSemigroup as "Inverse Semigroup" in "Inverse Semigroups"
 
 -- MONOID DEFINITIONS
 

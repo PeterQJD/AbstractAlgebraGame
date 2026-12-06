@@ -15,6 +15,9 @@ class MyCommSemigroup (S : Type u) extends MySemigroup S where
 class MyInvSemigroup (I : Type u) extends MySemigroup I, Inv I where
   mul_inv_mul (a : I) : a * a⁻¹ * a = a
   inv_mul_inv (a : I) : a⁻¹ * a * a⁻¹ = a⁻¹
+  /-- `a⁻¹` is the only element `b` with `a * b * a = a` and `b * a * b = b`. Without this,
+  the axioms describe a regular semigroup with a chosen inverse, not an inverse semigroup. -/
+  inv_unique (a b : I) (h₁ : a * b * a = a) (h₂ : b * a * b = b) : b = a⁻¹
 
 class MyMonoid (M : Type u) extends MySemigroup M where
   e : M
