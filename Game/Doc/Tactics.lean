@@ -6,14 +6,16 @@ The `rfl` tactic closes goals of the form `x = x`.
 TacticDoc rfl
 
 /--
-`rewrite [h]` rewrites the current goal using hypothesis `h`.
+`rewrite [h]` rewrites the current goal using `h`, which can be a hypothesis or a theorem.
 
 Variants of this are `rewrite [h] at g`, which rewrite hypothesis `g` using `h`, and `rewrite [← h]`, which performs a *right to left* rewrite instead of a *left to right* one.
 -/
 TacticDoc rewrite
 
 /--
-`nth_rewrite m [h]` rewrites the mth occurence a variable using hypothesis `h`
+`nth_rewrite n [h]` rewrites only the `n`th occurrence of the left-hand side of `h` in the goal.
+
+For example, if `h : x = y` then `nth_rewrite 2 [h]` replaces the second `x` with `y`.
 -/
 TacticDoc nth_rewrite
 
@@ -23,7 +25,9 @@ If the current goal is `h`, where `h` is a hypothesis, then `exact h` will close
 TacticDoc exact
 
 /--
-If the goal is of the form `a ~ b` for a symmetric binary relation `~`, then `symm ~` will change the goal to `b ~ a`.
+If the goal is of the form `a = b` (or `a ~ b` for another symmetric relation `~`), then `symm` changes it to `b = a`.
+
+`symm at h` does the same to a hypothesis `h`.
 -/
 TacticDoc symm
 
@@ -38,9 +42,9 @@ If `h` is the hypothesis `p → q` then `apply h` will transform the goal from `
 TacticDoc apply
 
 /--
-The `specialiaze` tactic allows you use a particular instance of a for all statement.
+The `specialize` tactic allows you to use a particular instance of a for all statement.
 
-If `h` is the hypothesis `∀ x, p(x)` then `specialize h a` with transform `h` to `p(a)`.
+If `h` is the hypothesis `∀ x, p(x)` then `specialize h a` will transform `h` to `p(a)`.
 -/
 TacticDoc specialize
 

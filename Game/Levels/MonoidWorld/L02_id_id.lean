@@ -5,7 +5,7 @@ World "MonoidWorld"
 
 Level 2
 
-Title "A simple identity."
+Title "A Simple Identity"
 
 Introduction "
 The order in which you use `id_mul` and `mul_id` shouldn't matter.

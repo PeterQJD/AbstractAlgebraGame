@@ -52,7 +52,7 @@ If you experience issues / bugs, please open github issues:
 /-! Information to be displayed on the servers landing page. -/
 Languages "en"
 CaptionShort "A game for students new to abstract algebra."
-CaptionLong "In this game you will prove basic propositions in different algebraic structures. You will also learn a little bit about the interactice proof assistant Lean."
+CaptionLong "In this game you will prove basic propositions in different algebraic structures. You will also learn a little bit about the interactive proof assistant Lean."
 -- Prerequisites "" -- add this if your game depends on other games
 -- CoverImage "images/cover.png"
 

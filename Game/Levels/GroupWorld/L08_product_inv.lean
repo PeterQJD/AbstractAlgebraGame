@@ -9,7 +9,7 @@ Title "Product Inverse"
 Introduction "
 In this level you will prove that the inverse of a product of two group elements is the reverse product of their inverses.
 
-You will be familiar with this result in the context of matrix multiplication and composition of inverses.
+You will be familiar with this result in the context of matrix multiplication and composition of functions.
 
 Some of the theorems proved in the previous levels will help you to close the goal.
 "

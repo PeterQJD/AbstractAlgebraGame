@@ -11,7 +11,7 @@ Level 1
 Title "Group Inverses"
 
 Introduction "
-It's more common to think of a group as bulding on a monoid structure and that's the approach we'll take in this level.
+It's more common to think of a group as building on a monoid structure and that's the approach we'll take in this level.
 
 This means that we already have the `mul_assoc`, `mul_id` and `id_mul` axioms.
 

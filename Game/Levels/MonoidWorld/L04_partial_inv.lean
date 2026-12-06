@@ -4,7 +4,7 @@ World "MonoidWorld"
 
 Level 4
 
-Title "Partial inverses"
+Title "Left and Right Inverses Agree"
 
 Introduction "
 You will need to use `mul_assoc` at least once in your proof.

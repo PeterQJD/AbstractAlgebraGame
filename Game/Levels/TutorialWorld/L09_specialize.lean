@@ -10,7 +10,7 @@ In level 7 we learned how to prove a for all statement using the `intro` tactic 
 
 In this level we will learn how to *use* a for all statement.
 
-Hypothesis `h` states that `∀ a, n + a = m + a`. In particular, `n + a = m + a` holds for the specific case `a = 0`.
+Hypothesis `h` states that `∀ a, m + a = n + a`. In particular, `m + a = n + a` holds for the specific case `a = 0`.
 
 In Lean, we express this as `specialize h 0`. Give it a go.
 "

@@ -5,7 +5,7 @@ The natural numbers. These are used in Tutorial World to demonstrate certain tac
 -/
 DefinitionDoc MyNat as "ℕ" in "Tutorial"
 
--- SEMIGROUP DEFINTIONS
+-- SEMIGROUP DEFINITIONS
 
 /--
 A **semigroup** is a set $S$ equipped with an associative binary operation. The binary operation is denoted by $*$ and the associativity axiom states that for all elements $a, b, c ∈ S$, $(a * b) * c = a * (b * c)$.
@@ -18,7 +18,7 @@ Let $S$ be a semigroup and let $a ∈ S$. Then $a$ is an **idempotent** if $a * 
 DefinitionDoc MySemigroup.Idempotent as "Idempotent" in "Semigroups"
 
 /--
-A **commutative semigroup** is a semigroup $S$ that has a commuatitive binary operation: for all elements $a, b ∈ S$, $a * b = b * a$.
+A **commutative semigroup** is a semigroup $S$ that has a commutative binary operation: for all elements $a, b ∈ S$, $a * b = b * a$.
 -/
 DefinitionDoc MyCommSemigroup as "Commutative Semigroup" in "Semigroups"
 
@@ -34,7 +34,7 @@ A **weak inverse** of an element $x$ in a semigroup $S$ is some $y ∈ S$ such t
 -/
 DefinitionDoc MyInverseSemigroup.Weak_inverse as "Weak inverse" in "Inverse Semigroups"
 
--- MONOID DEFNITIONS
+-- MONOID DEFINITIONS
 
 /--
 A **monoid** $M$ is a semigroup with the additional property of having an **identity element**. An identity element $e ∈ M$ is such that for all $a ∈ M$, $e * a = a$ and $a * e = a$.

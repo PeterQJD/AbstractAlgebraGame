@@ -30,8 +30,16 @@ instance instOfNat {n : Nat} : OfNat MyNat n where
 instance : ToString MyNat where
   toString p := toString (toNat p)
 
-theorem zero_eq_0 : MyNat.zero = 0 := rfl
-
 def one : MyNat := MyNat.succ 0
+
+universe u
+
+/-- Induction on `ℕ`, stated with `0` instead of `MyNat.zero`: `induction` uses it, so the
+zero case of a proof by induction shows `0`. -/
+@[induction_eliminator]
+def rec' {motive : MyNat → Sort u} (zero : motive 0)
+    (succ : (n : MyNat) → (n_ih : motive n) → motive (succ n)) : (t : MyNat) → motive t
+  | .zero => zero
+  | .succ n => succ n (rec' zero succ n)
 
 end MyNat

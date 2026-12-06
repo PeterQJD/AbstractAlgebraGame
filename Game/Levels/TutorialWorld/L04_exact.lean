@@ -16,7 +16,7 @@ Use a single `rewrite` and `exact` to prove that `x=z` whenever `x=y` and `y=z`.
 NewTactic exact
 
 /--If $x$, $y$, and $z$ are natural numbers, and $x = y$ and $y = z$, then $x = z$.-/
-Statement (x y z : Nat) (h1 : x = y) (h2 : y = z): x = z := by
+Statement (x y z : ℕ) (h1 : x = y) (h2 : y = z): x = z := by
   rewrite [h1]
   exact h2
 

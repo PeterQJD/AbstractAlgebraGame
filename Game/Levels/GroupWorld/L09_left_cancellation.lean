@@ -32,7 +32,7 @@ Statement mul_left_cancel (a b c : G) (h : a * b = a * c) : b = c := by
   rfl
 
 Conclusion "
-Well done! Now lets see what we can prove with our new result.
+Well done! Now let's see what we can prove with our new result.
 "
 
 end MyGroup
